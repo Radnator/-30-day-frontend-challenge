@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 06- Student Form</title>
+</head>
+<body>
+<header>
+        <h1>Student Form</h1>
+</header>
+<main>
+    <form action="#" method="post">
+     <fieldset>
+        <legend>Student Details </legend>
+    <p> 
+        <label for="full-name">Full Name:</label>
+        <input type="text" id="full-name" name="full-name" required>
+     </fieldset>
+    </p>
+        <fieldset>
+        <legend>Email Address</legend>
+        <p>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+        </fieldset>
+        </p>
+    <fieldset>
+        <legend> Password </legend>
+    <p> 
+        <label for="password"> Password: </label>
+        <input type="password" id="password" name="password" required>
+    </fieldset>
+    </p>
+    <fieldset>
+        <legend> Date of Birth </legend>
+    <p>
+        <input type="date" id="dob" name="dob" required>
+    </fieldset>
+    </p>
+    <fieldset>
+        <legend> Gender </legend>
+        <input type="radio" id="male" name="gender" value="male" required>
+        <label for="male"> Male </label>
+        <input type="radio" id="female" name="gender" value="female" required>
+        <label for="female"> Female </label>
+    </fieldset>
+    </p>
+     <fieldset>
+        <legend> Course Selection </legend>
+        <select id="course" name="course" required>
+            <option value="">Select a course</option>
+            <option value="course1">HTML</option>
+            <option value="course2">CSS</option>
+            <option value="course3">JavaScript</option>
+        </select>
+     </fieldset>
+     </p>
+    <fieldset>
+        <legend> Interests </legend>
+        <input type="checkbox" id="interest1" name="interests" value="interest1">
+        <label for="interest1"> Web Development </label>
+        <input type="checkbox" id="interest2" name="interests" value="interest2">
+        <label for="interest2"> Data Science </label>   
+        <input type="checkbox" id="interest3" name="interests" value="interest3">
+        <label for="interest3"> Machine Learning </label>
+    </fieldset>  
+</p>
+<fieldset>
+    <legend> Message box </legend>
+    <p>
+        <textarea id="message" name="message" rows="4" cols="50" required></textarea>
+    </p>
+</fieldset>
+<fieldset>
+    <legend> Submit </legend>
+    <button type="submit">Submit </button>
+</fieldset>
+<fieldset>
+     <legend> Reset</legend>
+     <button type="reset">Reset </button>
+</fieldset>
+
+
+
+    </form>
+</main>
+</body>
+</html>
